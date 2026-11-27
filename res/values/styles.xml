@@ -18,10 +18,10 @@
 -->
 
 <resources>
-    <style name="Theme.WallpaperPicker" parent="@android:style/Theme.Holo.NoActionBar">
+    <style name="Theme.WallpaperPicker" parent="@android:style/Theme.DeviceDefault.NoActionBar">
     </style>
 
-    <style name="Theme" parent="@android:style/Theme.Holo.Wallpaper.NoTitleBar">
+    <style name="Theme" parent="@android:style/Theme.DeviceDefault.Wallpaper.NoTitleBar">
     </style>
 
     <style name="ClingButton">
